@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thumb Dummy Settings</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21.5 6.5C21.5 6.5 21.3 5.1 20.7 4.5C19.9 3.7 19.0 3.7 18.6 3.6C16.2 3.5 12 3.5 12 3.5C12 3.5 7.8 3.5 5.4 3.6C5.0 3.7 4.1 3.7 3.3 4.5C2.7 5.1 2.5 6.5 2.5 6.5C2.5 6.5 2.3 8.0 2.3 9.5V11.5C2.3 13.0 2.5 14.5 2.5 14.5C2.5 14.5 2.7 15.9 3.3 16.5C4.1 17.3 5.2 17.3 5.6 17.4C7.0 17.5 12 17.5 12 17.5C12 17.5 16.2 17.5 18.6 17.4C19.0 17.3 19.9 17.3 20.7 16.5C21.3 15.9 21.5 14.5 21.5 14.5C21.5 14.5 21.7 13.0 21.7 11.5V9.5C21.7 8.0 21.5 6.5 21.5 6.5Z" fill="#FF0000"/>
+                    <path d="M9.5 12.5L15.5 9.5L9.5 6.5V12.5Z" fill="white"/>
+                </svg>
+                <h1>Thumb Dummy</h1>
+            </div>
+            <p>Customize the dummy video injected into your YouTube homepage.</p>
+        </header>
+
+        <form id="settings-form">
+            <div class="section">
+                <h2>Video Details</h2>
+                
+                <div class="input-group file-upload">
+                    <label for="thumbnail">Video Thumbnail</label>
+                    <div class="upload-area" id="thumbnail-drop">
+                        <span class="upload-icon">📷</span>
+                        <span class="upload-text">Click to upload thumbnail</span>
+                        <input type="file" id="thumbnail" accept="image/*" hidden>
+                        <img id="thumbnail-preview" class="preview-img" src="" style="display: none;">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="title">Video Title</label>
+                    <input type="text" id="title" placeholder="e.g. My Awesome Video" required>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Channel Details</h2>
+
+                <div class="input-group file-upload">
+                    <label for="avatar">Channel Avatar</label>
+                    <div class="upload-area avatar-drop" id="avatar-drop">
+                        <span class="upload-icon">👤</span>
+                        <span class="upload-text">Click to upload</span>
+                        <input type="file" id="avatar" accept="image/*" hidden>
+                        <img id="avatar-preview" class="preview-img" src="" style="display: none;">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="channel">Channel Name</label>
+                    <input type="text" id="channel" placeholder="e.g. MrBeast" required>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Metrics</h2>
+                <div class="row">
+                    <div class="input-group">
+                        <label for="views">View Count</label>
+                        <input type="text" id="views" placeholder="e.g. 1.2M views" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="time">Time Uploaded</label>
+                        <input type="text" id="time" placeholder="e.g. 2 hours ago" required>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="status-message" id="status"></div>
+            
+            <button type="submit" class="btn-primary">
+                Save Changes
+                <span class="loader" style="display: none;"></span>
+            </button>
+            <button type="button" id="clear-btn" class="btn-secondary">Clear All</button>
+        </form>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
