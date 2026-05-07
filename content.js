@@ -1,4 +1,4 @@
-// content.js - YT Thumbnail Dummy
+// content.js - YT Thumb Dummy
 
 /**
  * We reconstruct a YouTube-style video card purely from scratch using 
